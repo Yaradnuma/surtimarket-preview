@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surtimarket C.A. - Licores</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { navy: '#003399' }, fontFamily: { sans: ['Inter', 'sans-serif'] } } } }
+    </script>
+    <style>
+        @keyframes scrollX { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        .animate-scroll-x { animation: scrollX 30s linear infinite; width: max-content; }
+        .animate-scroll-x:hover { animation-play-state: paused; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased min-h-screen flex flex-col relative">
+
+    <div class="fixed inset-0 z-[-2] bg-[url('assets/hero_liquor_aisle_1778537372727.png')] bg-cover bg-center"></div>
+    <div class="fixed inset-0 z-[-1] bg-black/75 backdrop-blur-sm"></div>
+
+    <nav class="bg-navy/95 backdrop-blur-md text-white h-20 px-6 sm:px-12 flex items-center justify-between shadow-lg sticky top-0 z-50 border-b border-white/10">
+        <a href="index.html" class="flex items-center gap-3 hover:opacity-90 transition">
+            <img src="assets/Logo.jpg" alt="Logo" class="w-12 h-12 rounded-full object-cover border-2 border-white">
+        </a>
+        <div class="hidden md:flex space-x-8 text-sm font-semibold">
+            <a href="index.html" class="text-white/70 hover:text-white transition">Inicio</a>
+            <a href="licores.html" class="text-white border-b-2 border-white pb-1">Licores</a>
+            <a href="viveres.html" class="text-white/70 hover:text-white transition">Víveres</a>
+            <a href="farmacia.html" class="text-white/70 hover:text-white transition">Farmacia</a>
+        </div>
+        <div class="flex items-center space-x-5">
+            <input type="text" placeholder="Buscar..." class="hidden sm:block bg-white/10 border border-white/20 text-white rounded-full px-5 py-2 focus:outline-none w-48 text-sm">
+            <button class="relative hover:text-blue-200 transition"><i class="fas fa-shopping-cart text-lg"></i></button>
+            <button class="hover:text-blue-200 transition"><i class="far fa-user-circle text-xl"></i></button>
+        </div>
+    </nav>
+
+    <main class="flex-grow py-12">
+        <div class="px-8 md:px-20 mb-10 text-center">
+            <h1 class="text-5xl font-black text-white drop-shadow-md mb-4">Licores Premium</h1>
+            <p class="text-gray-300 text-lg font-medium drop-shadow">La mejor selección nacional e importada a tu alcance.</p>
+        </div>
+
+        <section class="py-8 overflow-hidden bg-black/40 border-y border-white/10 backdrop-blur-md">
+            <div class="flex animate-scroll-x pb-4">
+                <div class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 group cursor-pointer">
+                    <img src="assets/product_rum_1778537690198.png" alt="Ron" class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500">
+                    <h3 class="text-black font-extrabold text-2xl">Ron Cacique Añejo</h3>
+                    <div class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4"><p class="text-navy font-black text-3xl">$14.99</p><button class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800"><i class="fas fa-plus"></i></button></div>
+                </div>
+                <div class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 group cursor-pointer">
+                    <img src="assets/product_rum_1778537690198.png" alt="Ron" class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500 filter hue-rotate-15">
+                    <h3 class="text-black font-extrabold text-2xl">Ron Premium</h3>
+                    <div class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4"><p class="text-navy font-black text-3xl">$22.00</p><button class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800"><i class="fas fa-plus"></i></button></div>
+                </div>
+                <div class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 group cursor-pointer">
+                    <img src="assets/product_rum_1778537690198.png" alt="Ron" class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500 filter grayscale">
+                    <h3 class="text-black font-extrabold text-2xl">Ron Extra Seco</h3>
+                    <div class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4"><p class="text-navy font-black text-3xl">$18.50</p><button class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800"><i class="fas fa-plus"></i></button></div>
+                </div>
+                 <div class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 group cursor-pointer">
+                    <img src="assets/product_rum_1778537690198.png" alt="Ron" class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500">
+                    <h3 class="text-black font-extrabold text-2xl">Ron Cacique Añejo</h3>
+                    <div class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4"><p class="text-navy font-black text-3xl">$14.99</p><button class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800"><i class="fas fa-plus"></i></button></div>
+                </div>
+                <div class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 group cursor-pointer">
+                    <img src="assets/product_rum_1778537690198.png" alt="Ron" class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500 filter hue-rotate-15">
+                    <h3 class="text-black font-extrabold text-2xl">Ron Premium</h3>
+                    <div class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4"><p class="text-navy font-black text-3xl">$22.00</p><button class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800"><i class="fas fa-plus"></i></button></div>
+                </div>
+                <div class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 group cursor-pointer">
+                    <img src="assets/product_rum_1778537690198.png" alt="Ron" class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500 filter grayscale">
+                    <h3 class="text-black font-extrabold text-2xl">Ron Extra Seco</h3>
+                    <div class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4"><p class="text-navy font-black text-3xl">$18.50</p><button class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800"><i class="fas fa-plus"></i></button></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-navy/95 backdrop-blur-xl text-white py-8 text-center text-sm border-t border-white/10 mt-auto">
+        <p class="font-medium text-lg">&copy; 2026 Surtimarket C.A. | <a href="index.html" class="underline hover:text-blue-300">Volver al inicio</a></p>
+    </footer>
+</body>
+</html>

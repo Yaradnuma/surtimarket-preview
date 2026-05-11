@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surtimarket C.A. - Inicio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/png" href="assets/Logo.jpg">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { navy: '#003399', lightbg: '#F0F8FF' },
+                    fontFamily: { sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes scrollX {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .animate-scroll-x {
+            animation: scrollX 40s linear infinite;
+            width: max-content;
+        }
+
+        .animate-scroll-x:hover {
+            animation-play-state: paused;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 antialiased min-h-screen flex flex-col relative">
+
+    <!-- Fondo oscuro dinámico con leve desenfoque -->
+    <div class="fixed inset-0 z-[-2] bg-[url('assets/insta_grocery_1778537971655.png')] bg-cover bg-center"></div>
+    <div class="fixed inset-0 z-[-1] bg-black/75 backdrop-blur-sm"></div>
+
+    <nav
+        class="bg-navy/95 backdrop-blur-md text-white h-20 px-6 sm:px-12 flex items-center justify-between shadow-lg sticky top-0 z-50 border-b border-white/10">
+        <a href="index.html" class="flex items-center gap-3 hover:opacity-90 transition">
+            <img src="assets/Logo.jpg" alt="Logo Surtimarket"
+                class="w-12 h-12 rounded-full object-cover border-2 border-white shadow-md">
+        </a>
+        <div class="hidden md:flex space-x-8 text-sm font-semibold tracking-wide">
+            <a href="index.html" class="text-white border-b-2 border-white pb-1">Inicio</a>
+            <a href="licores.html" class="text-white/70 hover:text-white transition">Licores</a>
+            <a href="viveres.html" class="text-white/70 hover:text-white transition">Víveres</a>
+            <a href="farmacia.html" class="text-white/70 hover:text-white transition">Farmacia</a>
+        </div>
+        <div class="flex items-center space-x-5">
+            <input type="text" placeholder="Buscar productos..."
+                class="hidden sm:block bg-white/10 border border-white/20 text-white placeholder-white/60 rounded-full px-5 py-2 focus:outline-none focus:bg-white/20 focus:ring-2 focus:ring-white/50 w-56 text-sm shadow-inner transition-all">
+            <button class="relative hover:text-blue-200 transition">
+                <i class="fas fa-shopping-cart text-lg"></i>
+                <span
+                    class="absolute -top-1.5 -right-2 bg-red-500 text-white text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center shadow">0</span>
+            </button>
+            <button class="hover:text-blue-200 transition">
+                <i class="far fa-user-circle text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="relative h-[500px] w-full mt-4 md:mt-8 px-4 md:px-12">
+        <div class="w-full h-full rounded-3xl overflow-hidden relative shadow-2xl border border-white/10">
+            <img src="assets/hero_liquor_aisle_1778537372727.png" class="absolute inset-0 w-full h-full object-cover"
+                alt="Surtimarket Interior">
+            <div class="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/70 to-transparent"></div>
+            <div class="relative z-10 flex flex-col justify-center h-full px-8 md:px-20 max-w-3xl">
+                <h1 class="text-white text-5xl md:text-7xl font-black mb-6 leading-tight drop-shadow-lg tracking-tight">
+                    Surtimarket:<br>Tu Distribuidor.
+                </h1>
+                <p class="text-gray-200 text-xl mb-10 max-w-lg font-medium drop-shadow">Calidad, variedad y los mejores
+                    precios para tu hogar o negocio en Margarita.</p>
+                <button
+                    class="bg-white text-navy font-bold py-4 px-10 rounded-full w-max hover:bg-gray-100 hover:scale-105 transition-all shadow-xl text-lg">
+                    Ver Ofertas del Mes
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-8 flex justify-center gap-12 sm:gap-24 flex-wrap">
+        <a href="licores.html" class="flex flex-col items-center group cursor-pointer">
+            <div
+                class="w-24 h-24 rounded-3xl bg-white/10 backdrop-blur-md text-white flex items-center justify-center text-4xl shadow-xl transition-all group-hover:scale-110 group-hover:bg-white group-hover:text-navy border border-white/20">
+                <i class="fas fa-wine-bottle"></i>
+            </div>
+            <span class="text-white font-black mt-6 text-lg tracking-wide drop-shadow-md">Licores</span>
+        </a>
+        <a href="#" class="flex flex-col items-center group cursor-pointer">
+            <div
+                class="w-24 h-24 rounded-3xl bg-white/10 backdrop-blur-md text-white flex items-center justify-center text-4xl shadow-xl transition-all group-hover:scale-110 group-hover:bg-white group-hover:text-navy border border-white/20">
+                <i class="fas fa-mobile-alt"></i>
+            </div>
+            <span class="text-white font-black mt-6 text-lg tracking-wide drop-shadow-md">Contáctanos</span>
+        </a>
+        <a href="farmacia.html" class="flex flex-col items-center group cursor-pointer">
+            <div
+                class="w-24 h-24 rounded-3xl bg-white/10 backdrop-blur-md text-white flex items-center justify-center text-4xl shadow-xl transition-all group-hover:scale-110 group-hover:bg-white group-hover:text-navy border border-white/20">
+                <i class="fas fa-pills"></i>
+            </div>
+            <span class="text-white font-black mt-6 text-lg tracking-wide drop-shadow-md">Farmacia</span>
+        </a>
+        <a href="#" class="flex flex-col items-center group cursor-pointer">
+            <div
+                class="w-24 h-24 rounded-3xl bg-white/10 backdrop-blur-md text-white flex items-center justify-center text-4xl shadow-xl transition-all group-hover:scale-110 group-hover:bg-white group-hover:text-navy border border-white/20">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <span class="text-white font-black mt-6 text-lg tracking-wide drop-shadow-md">Ubicación</span>
+        </a>
+    </section>
+
+    <section class="py-12 overflow-hidden bg-black/40 border-y border-white/10 backdrop-blur-md">
+        <div class="px-8 md:px-20 mb-10 text-center">
+            <h2 class="text-4xl font-black text-white drop-shadow-md">Productos Destacados</h2>
+            <p class="text-gray-300 mt-2 font-medium">Desliza el cursor para pausar la animación</p>
+        </div>
+
+        <div class="flex animate-scroll-x pb-8 pt-4">
+            <!-- GROUP 1 -->
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <span
+                    class="bg-red-500 text-white text-sm font-bold px-4 py-1.5 rounded-full absolute top-6 right-6 shadow-md z-10">OFERTA</span>
+                <img src="assets/product_rum_1778537690198.png" alt="Ron Cacique"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500">
+                <h3 class="text-black font-extrabold text-2xl leading-tight">Ron Cacique Añejo</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest">Licores</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                    <p class="text-navy font-black text-3xl">$14.99</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <span
+                    class="bg-green-500 text-white text-sm font-bold px-4 py-1.5 rounded-full absolute top-6 right-6 shadow-md z-10">NUEVO</span>
+                <img src="assets/product_pasta_1778537731312.png" alt="Pasta Pan"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500">
+                <h3 class="text-black font-extrabold text-2xl leading-tight">Pasta Pan 1Kg</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest">Víveres</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                    <p class="text-navy font-black text-3xl">$1.20</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <img src="assets/product_aspirin_1778537742787.png" alt="Aspirina"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500 relative z-10">
+                <h3 class="text-black font-extrabold text-2xl leading-tight relative z-10">Aspirina 100mg</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest relative z-10">Farmacia</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100 relative z-10">
+                    <p class="text-navy font-black text-3xl">$3.50</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <span
+                    class="bg-red-500 text-white text-sm font-bold px-4 py-1.5 rounded-full absolute top-6 right-6 shadow-md z-10">OFERTA</span>
+                <img src="assets/product_water_1778537855140.png" alt="Agua Minalba"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500">
+                <h3 class="text-black font-extrabold text-2xl leading-tight">Agua Minalba 1L</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest">Bebidas</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                    <p class="text-navy font-black text-3xl">$0.80</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <img src="assets/product_rum_1778537690198.png" alt="Ron Premium"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500 filter hue-rotate-15">
+                <h3 class="text-black font-extrabold text-2xl leading-tight">Ron Premium</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest">Licores</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                    <p class="text-navy font-black text-3xl">$22.00</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+
+            <!-- GROUP 2 (DUPLICATE) -->
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <span
+                    class="bg-red-500 text-white text-sm font-bold px-4 py-1.5 rounded-full absolute top-6 right-6 shadow-md z-10">OFERTA</span>
+                <img src="assets/product_rum_1778537690198.png" alt="Ron Cacique"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500">
+                <h3 class="text-black font-extrabold text-2xl leading-tight">Ron Cacique Añejo</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest">Licores</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                    <p class="text-navy font-black text-3xl">$14.99</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <span
+                    class="bg-green-500 text-white text-sm font-bold px-4 py-1.5 rounded-full absolute top-6 right-6 shadow-md z-10">NUEVO</span>
+                <img src="assets/product_pasta_1778537731312.png" alt="Pasta Pan"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500">
+                <h3 class="text-black font-extrabold text-2xl leading-tight">Pasta Pan 1Kg</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest">Víveres</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                    <p class="text-navy font-black text-3xl">$1.20</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <img src="assets/product_aspirin_1778537742787.png" alt="Aspirina"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500 relative z-10">
+                <h3 class="text-black font-extrabold text-2xl leading-tight relative z-10">Aspirina 100mg</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest relative z-10">Farmacia</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100 relative z-10">
+                    <p class="text-navy font-black text-3xl">$3.50</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <span
+                    class="bg-red-500 text-white text-sm font-bold px-4 py-1.5 rounded-full absolute top-6 right-6 shadow-md z-10">OFERTA</span>
+                <img src="assets/product_water_1778537855140.png" alt="Agua Minalba"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500">
+                <h3 class="text-black font-extrabold text-2xl leading-tight">Agua Minalba 1L</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest">Bebidas</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                    <p class="text-navy font-black text-3xl">$0.80</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+            <div
+                class="bg-white rounded-[2rem] shadow-2xl p-8 flex flex-col items-center text-center shrink-0 w-[22rem] mx-4 relative overflow-hidden group">
+                <img src="assets/product_rum_1778537690198.png" alt="Ron Premium"
+                    class="h-56 object-contain mb-6 transform group-hover:scale-110 transition-transform duration-500 filter hue-rotate-15">
+                <h3 class="text-black font-extrabold text-2xl leading-tight">Ron Premium</h3>
+                <p class="text-gray-400 text-sm mt-1 uppercase font-bold tracking-widest">Licores</p>
+                <div
+                    class="mt-6 w-full flex justify-between items-center bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                    <p class="text-navy font-black text-3xl">$22.00</p>
+                    <button
+                        class="bg-navy text-white rounded-xl w-12 h-12 flex items-center justify-center hover:bg-blue-800 transition-colors shadow-lg"><i
+                            class="fas fa-plus text-xl"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="w-full flex flex-col items-center py-24 px-6 relative mt-12">
+        <h2 class="text-white font-black text-4xl mb-12 drop-shadow-md">Síguenos en @surtimarketmgta</h2>
+        <div
+            class="bg-white/10 backdrop-blur-xl rounded-[3rem] shadow-2xl p-10 w-full max-w-5xl border border-white/20">
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-8 mb-10 text-center md:text-left">
+                <img src="assets/Logo.jpg" alt="Logo"
+                    class="w-24 h-24 rounded-full border-4 border-white/30 shadow-lg object-cover">
+                <div>
+                    <h3 class="font-black text-white text-2xl leading-tight mb-2 drop-shadow">surtimarketmgta</h3>
+                    <div class="flex justify-center md:justify-start gap-6 text-sm text-gray-300">
+                        <span><strong class="font-black text-white text-lg">106</strong> posts</span>
+                        <span><strong class="font-black text-white text-lg">2504</strong> seguidores</span>
+                        <span><strong class="font-black text-white text-lg">65</strong> seguidos</span>
+                    </div>
+                </div>
+                <a href="https://www.instagram.com/surtimarketmgta/" target="_blank"
+                    class="md:ml-auto bg-gradient-to-r from-blue-600 to-navy hover:from-blue-700 hover:to-blue-900 text-white font-bold py-3 px-8 rounded-xl transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">Seguir
+                    Perfil</a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square rounded-3xl overflow-hidden relative group cursor-pointer shadow-md"><img
+                        src="assets/product_rum_1778537690198.png" class="w-full h-full object-cover p-6 bg-white"
+                        alt="Post">
+                    <div
+                        class="absolute inset-0 bg-navy/70 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 backdrop-blur-sm">
+                        <i
+                            class="fas fa-heart text-white text-4xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <div
+                    class="aspect-square rounded-3xl overflow-hidden relative group cursor-pointer shadow-md md:col-span-2 md:row-span-2">
+                    <img src="assets/insta_grocery_1778537971655.png" class="w-full h-full object-cover" alt="Post">
+                    <div
+                        class="absolute inset-0 bg-navy/70 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 backdrop-blur-sm">
+                        <i
+                            class="fas fa-heart text-white text-5xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i><span
+                            class="text-white font-bold mt-4 text-xl">Ver en Instagram</span></div>
+                </div>
+                <div class="aspect-square rounded-3xl overflow-hidden relative group cursor-pointer shadow-md"><img
+                        src="assets/product_pasta_1778537731312.png" class="w-full h-full object-cover p-6 bg-white"
+                        alt="Post">
+                    <div
+                        class="absolute inset-0 bg-navy/70 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 backdrop-blur-sm">
+                        <i
+                            class="fas fa-heart text-white text-4xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <div class="aspect-square rounded-3xl overflow-hidden relative group cursor-pointer shadow-md"><img
+                        src="assets/product_aspirin_1778537742787.png" class="w-full h-full object-cover p-6 bg-white"
+                        alt="Post">
+                    <div
+                        class="absolute inset-0 bg-navy/70 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 backdrop-blur-sm">
+                        <i
+                            class="fas fa-heart text-white text-4xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <div class="aspect-square rounded-3xl overflow-hidden relative group cursor-pointer shadow-md"><img
+                        src="assets/product_water_1778537855140.png" class="w-full h-full object-cover p-6 bg-white"
+                        alt="Post">
+                    <div
+                        class="absolute inset-0 bg-navy/70 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 backdrop-blur-sm">
+                        <i
+                            class="fas fa-heart text-white text-4xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer
+        class="bg-navy/95 backdrop-blur-xl text-white py-12 px-8 lg:px-20 flex flex-col md:flex-row justify-between items-center gap-8 mt-auto border-t border-white/10 relative z-10">
+        <div class="text-sm text-center md:text-left">
+            <h4 class="font-black text-2xl mb-4 flex items-center justify-center md:justify-start gap-4"><img
+                    src="assets/Logo.jpg" class="w-10 h-10 rounded-full border-2 border-white shadow-md">Surtimarket
+                C.A.</h4>
+            <p class="flex items-center justify-center md:justify-start gap-3 mb-2 text-gray-300"><i
+                    class="fas fa-phone w-5"></i> (52) 434-8701</p>
+            <p class="flex items-center justify-center md:justify-start gap-3 text-gray-300"><i
+                    class="fas fa-envelope w-5"></i> (53) 409-0000</p>
+        </div>
+        <div class="text-sm text-center bg-white/10 px-8 py-5 rounded-2xl border border-white/20 shadow-lg">
+            <p class="text-gray-300 mb-2 font-medium"><i class="fas fa-link mr-2"></i>Visita nuestro Linktree:</p>
+            <a href="https://beacons.ai/surtimarket"
+                class="font-black text-white hover:text-blue-300 transition text-xl">beacons.ai/surtimarket</a>
+        </div>
+        <div class="flex gap-5">
+            <a href="https://www.instagram.com/surtimarketmgta/"
+                class="w-14 h-14 rounded-full bg-white/10 border border-white/20 flex items-center justify-center hover:bg-white hover:text-navy hover:scale-110 transition-all text-2xl shadow-lg"><i
+                    class="fab fa-instagram"></i></a>
+            <a href="#"
+                class="w-14 h-14 rounded-full bg-white/10 border border-white/20 flex items-center justify-center hover:bg-white hover:text-navy hover:scale-110 transition-all text-2xl shadow-lg"><i
+                    class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+</body>
+
+</html>
